@@ -102,25 +102,26 @@
 \RequirePackage{indentfirst}
 \RequirePackage[neverdecrease]{paralist}
 \ifthu@xetex
-  \RequirePackage{xunicode,xltxtra}
-  \RequirePackage[CJKnumber,CJKtextspaces,CJKmathspaces]{xeCJK}
-  \punctstyle{kaiming}
-  % todo: minor fix of CJKnumb
-  \def\CJK@null{\kern\CJKnullspace\Unicode{48}{7}\kern\CJKnullspace}
-  \defaultfontfeatures{Mapping=tex-text} % after fontspec
-  \setCJKmainfont[BoldFont={Adobe Heiti Std}, ItalicFont={Adobe Kaiti Std}]{Adobe Song Std}
-  \setCJKsansfont{Adobe Heiti Std}
-  \setCJKmonofont{Adobe Kaiti Std}
-  \setCJKfamilyfont{song}{Adobe Song Std}
-  \setCJKfamilyfont{hei}{Adobe Heiti Std}
-  \setCJKfamilyfont{fs}{Adobe Fangsong Std}
-  \setCJKfamilyfont{kai}{Adobe Kaiti Std}
-  \setCJKfamilyfont{li}{Adobe Kaiti Std} % todo: 用隶书字体代替
-  \setCJKfamilyfont{you}{Adobe Kaiti Std} % todo: 用幼圆字体代替
+  \RequirePackage{xeCJK}
+  \RequirePackage{zhnumber}
+  \let\CJKnumber\zhnumber
+  \let\CJKdigits\zhdigits
+  \xeCJKsetup{PunctStyle=kaiming}
+  % Use TeX Live fonts so the template can build without the Adobe fonts.
+  \setCJKmainfont[BoldFont=FandolSong-Bold.otf, ItalicFont=FandolKai-Regular.otf]{FandolSong-Regular.otf}
+  \setCJKsansfont[BoldFont=FandolHei-Bold.otf]{FandolHei-Regular.otf}
+  \setCJKmonofont{FandolFang-Regular.otf}
+  \setCJKfamilyfont{song}[BoldFont=FandolSong-Bold.otf]{FandolSong-Regular.otf}
+  \setCJKfamilyfont{hei}[BoldFont=FandolHei-Bold.otf]{FandolHei-Regular.otf}
+  \setCJKfamilyfont{fs}{FandolFang-Regular.otf}
+  \setCJKfamilyfont{kai}{FandolKai-Regular.otf}
+  \setCJKfamilyfont{li}{FandolKai-Regular.otf}
+  \setCJKfamilyfont{you}{FandolKai-Regular.otf}
+  \xeCJKDeclareCharClass{CJK}{"2460 -> "2469}
 
-  \setmainfont{Times New Roman}
-  \setsansfont{Arial}
-  \setmonofont{Courier New}
+  \setmainfont{Nimbus Roman}
+  \setsansfont{Nimbus Sans}
+  \setmonofont{Nimbus Mono PS}
 \else
   \RequirePackage{CJK}
   \RequirePackage{CJKnumb}
@@ -147,13 +148,8 @@
 \RequirePackage{booktabs}
 \RequirePackage[numbers,super,sort&compress]{natbib}
 \RequirePackage{hyperref}
-\ifxetex
-  \hypersetup{%
-    CJKbookmarks=true}
-\else
-  \hypersetup{%
-    unicode=true,
-    CJKbookmarks=true}
+\ifxetex\else
+  \hypersetup{unicode=true,CJKbookmarks=true}
 \fi
 \hypersetup{%
   bookmarksnumbered=true,
@@ -325,7 +321,7 @@
 \renewcommand{\chaptermark}[1]{\@mkboth{\@chapapp\  ~~#1}{}}
 \newlength\CJK@twochars
 \ifxetex
-  \def\CJK@spaceChar{\Unicode{48}{7}}
+  \def\CJK@spaceChar{\char"3000\relax}
 \else
   \ifthu@UTF
     \def\CJK@spaceChar{\Unicode{"030}{"000}}
@@ -345,21 +341,7 @@
   \let\endenumerate\endcompactenum
   \let\description\compactdesc
   \let\enddescription\endcompactdesc}
-\newcommand*\MakePerPage[2][\@ne]{%
-  \expandafter\def\csname c@pchk@#2\endcsname{\c@pchk@{#2}{#1}}%
-  \newcounter{pcabs@#2}%
-  \@addtoreset{pchk@#2}{#2}}
-\def\new@pagectr#1{\@newl@bel{pchk@#1}}
-\def\c@pchk@#1#2{\z@=\z@
-  \begingroup
-  \expandafter\let\expandafter\next\csname pchk@#1@\arabic{pcabs@#1}\endcsname
-  \addtocounter{pcabs@#1}\@ne
-  \expandafter\ifx\csname pchk@#1@\arabic{pcabs@#1}\endcsname\next
-  \else \setcounter{#1}{#2}\fi
-  \protected@edef\next{%
-    \string\new@pagectr{#1}{\arabic{pcabs@#1}}{\noexpand\thepage}}%
-  \protected@write\@auxout{}{\next}%
-  \endgroup\global\z@}
+\RequirePackage{perpage}
 \MakePerPage{footnote}
 \def\thu@textcircled#1{%
   \ifnum \value{#1} <10 \textcircled{\xiaoliu\arabic{#1}}
@@ -1028,7 +1010,12 @@
   \texttt{#1}}
 \newcommand{\wi}[1]{\index{#1}#1}
 \fi
-\newcommand*{\ziju}[1]{\renewcommand{\CJKglue}{\hskip #1}}
+\newcommand*{\ziju}[1]{%
+  \ifxetex
+    \xeCJKsetup{CJKglue={\hskip #1\relax}}%
+  \else
+    \renewcommand{\CJKglue}{\hskip #1}%
+  \fi}
 \newcommand{\pozhehao}{\kern0.3ex\rule[0.8ex]{2em}{0.1ex}\kern0.3ex}
 \def\thu@active@cjk{
   % Activate all >128 characters.
