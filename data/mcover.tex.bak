@@ -1,6 +1,6 @@
-%\renewcommand{\today}{\CJKnumber\year Äê \CJKnumber\month ÔÂ \CJKnumber\day ÈÕ}
-%\renewcommand{\today}{\number\year Äê \number\month ÔÂ \number\day ÈÕ}
-\renewcommand{\today}{\number\year Äê \number\month ÔÂ}
+%\renewcommand{\today}{\CJKnumber\year å¹´ \CJKnumber\month æœˆ \CJKnumber\day æ—¥}
+%\renewcommand{\today}{\number\year å¹´ \number\month æœˆ \number\day æ—¥}
+\renewcommand{\today}{\number\year å¹´ \number\month æœˆ}
 \begin{center}
 \vspace*{1.5cm}
 \begin{figure}[H] % use float package if you want it here
@@ -8,25 +8,25 @@
   \includegraphics[width=11.2cm]{schoolName}
 \end{figure}
 \vskip 0.1cm
-{\song\erhao\ziju{4pt}\textbf{Ë¶Ê¿/²©Ê¿Ñ§Î»ÂÛÎÄ}}
+{\song\erhao\ziju{4pt}\textbf{ç¡•å£«/åšå£«å­¦ä½è®ºæ–‡}}
 \vskip 1.2cm
-{\song\xiaoer\textbf{ÂÛÎÄÌâÄ¿}}
+{\song\xiaoer\textbf{è®ºæ–‡é¢˜ç›®}}
 \vskip 1cm
-{\song\xiaoer\textbf{ÂÛÎÄÓ¢ÎÄÌâÄ¿}}
+{\song\xiaoer\textbf{è®ºæ–‡è‹±æ–‡é¢˜ç›®}}
 \vskip 3.8cm\hspace*{2cm}
 \begin{minipage}[t]{5cm}
-{\xiaosan\song ×÷Õß£º}{\sihao\song XXXX}
+{\xiaosan\song ä½œè€…ï¼š}{\sihao\song XXXX}
 \vskip 0.6cm
-{\xiaosan\song µ¼Ê¦£º}{\sihao\song XXXX}
+{\xiaosan\song å¯¼å¸ˆï¼š}{\sihao\song XXXX}
 \end{minipage}
 
 \vfill\hspace*{1cm}
 
 \begin{minipage}[t]{5cm}
 \begin{center}
-{\xiaosan\song\textbf{±±¾©½»Í¨´óÑ§}}
+{\xiaosan\song\textbf{åŒ—äº¬äº¤é€šå¤§å­¦}}
 \vskip 0.6cm
-%ÈÕÆÚÎªÉú³Éµ±ÈÕ
+%æ—¥æœŸä¸ºç”Ÿæˆå½“æ—¥
 \today
 \end{center}
 \end{minipage}
@@ -37,27 +37,27 @@
 \mmchapter[]{}
 \thispagestyle{empty}
 
-\newpage%ÁíÆğÒ»Ò³£¬Ñ§Î»ÂÛÎÄ°æÈ¨Ê¹ÓÃÊÚÈ¨Êé
-\mmchapter[]{Ñ§Î»ÂÛÎÄ°æÈ¨Ê¹ÓÃÊÚÈ¨Êé}
+\newpage%å¦èµ·ä¸€é¡µï¼Œå­¦ä½è®ºæ–‡ç‰ˆæƒä½¿ç”¨æˆæƒä¹¦
+\mmchapter[]{å­¦ä½è®ºæ–‡ç‰ˆæƒä½¿ç”¨æˆæƒä¹¦}
 \thispagestyle{empty}
 
-±¾Ñ§Î»ÂÛÎÄ×÷ÕßÍêÈ«ÁË½â±±¾©½»Í¨´óÑ§ÓĞ¹Ø±£Áô¡¢Ê¹ÓÃÑ§Î»ÂÛÎÄµÄ¹æ¶¨¡£
-ÌØÊÚÈ¨±±¾©½»Í¨´óÑ§¿ÉÒÔ½«Ñ§Î»ÂÛÎÄµÄÈ«²¿»ò²¿·ÖÄÚÈİ±àÈëÓĞ¹ØÊı¾İ¿â½øĞĞ¼ìË÷£¬Ìá¹©ÔÄÀÀ·şÎñ,
-²¢²ÉÓÃÓ°Ó¡¡¢ËõÓ¡»òÉ¨ÃèµÈ¸´ÖÆÊÖ¶Î±£´æ¡¢»ã±àÒÔ¹©²éÔÄºÍ½èÔÄ¡£
-Í¬ÒâÑ§Ğ£Ïò¹ú¼ÒÓĞ¹Ø²¿ÃÅ»ò»ú¹¹ËÍ½»ÂÛÎÄµÄ¸´Ó¡¼şºÍ´ÅÅÌ¡£
+æœ¬å­¦ä½è®ºæ–‡ä½œè€…å®Œå…¨äº†è§£åŒ—äº¬äº¤é€šå¤§å­¦æœ‰å…³ä¿ç•™ã€ä½¿ç”¨å­¦ä½è®ºæ–‡çš„è§„å®šã€‚
+ç‰¹æˆæƒåŒ—äº¬äº¤é€šå¤§å­¦å¯ä»¥å°†å­¦ä½è®ºæ–‡çš„å…¨éƒ¨æˆ–éƒ¨åˆ†å†…å®¹ç¼–å…¥æœ‰å…³æ•°æ®åº“è¿›è¡Œæ£€ç´¢ï¼Œæä¾›é˜…è§ˆæœåŠ¡,
+å¹¶é‡‡ç”¨å½±å°ã€ç¼©å°æˆ–æ‰«æç­‰å¤åˆ¶æ‰‹æ®µä¿å­˜ã€æ±‡ç¼–ä»¥ä¾›æŸ¥é˜…å’Œå€Ÿé˜…ã€‚
+åŒæ„å­¦æ ¡å‘å›½å®¶æœ‰å…³éƒ¨é—¨æˆ–æœºæ„é€äº¤è®ºæ–‡çš„å¤å°ä»¶å’Œç£ç›˜ã€‚
 
-£¨±£ÃÜµÄÑ§Î»ÂÛÎÄÔÚ½âÃÜºóÊÊÓÃ±¾ÊÚÈ¨ËµÃ÷£©
+ï¼ˆä¿å¯†çš„å­¦ä½è®ºæ–‡åœ¨è§£å¯†åé€‚ç”¨æœ¬æˆæƒè¯´æ˜ï¼‰
 \vskip 4cm
 \begin{minipage}[t]{\textwidth}
 \begin{minipage}[t]{0.45\textwidth}
-Ñ§Î»ÂÛÎÄ×÷ÕßÇ©Ãû:
+å­¦ä½è®ºæ–‡ä½œè€…ç­¾å:
 \vskip 0.5cm
-Ç©×ÖÈÕÆÚ£º\hspace{1cm}Äê\hspace{0.5cm}ÔÂ\hspace{0.5cm} ÈÕ
+ç­¾å­—æ—¥æœŸï¼š\hspace{1cm}å¹´\hspace{0.5cm}æœˆ\hspace{0.5cm} æ—¥
 \end{minipage}\hfill
 \begin{minipage}[t]{0.45\textwidth}
-µ¼Ê¦Ç©Ãû£º
+å¯¼å¸ˆç­¾åï¼š
 \vskip 0.5cm
-Ç©×ÖÈÕÆÚ£º\hspace{1cm}Äê\hspace{0.5cm}ÔÂ\hspace{0.5cm} ÈÕ
+ç­¾å­—æ—¥æœŸï¼š\hspace{1cm}å¹´\hspace{0.5cm}æœˆ\hspace{0.5cm} æ—¥
 \end{minipage}
 \end{minipage}
 
@@ -65,21 +65,21 @@
 \mmchapter[]{}
 \thispagestyle{empty}
 
-\newpage%%ĞÂÒ»Ò³£¬º¬Ñ§Ğ£´úÂëÒ³
+\newpage%%æ–°ä¸€é¡µï¼Œå«å­¦æ ¡ä»£ç é¡µ
 
 \begin{minipage}[t][1cm]{\textwidth}\song\wuhao[1.5]
 \begin{minipage}[t]{0.5\textwidth}\raggedright
-Ñ§Ğ£´úÂë£º10004
+å­¦æ ¡ä»£ç ï¼š10004
 \end{minipage}\hfill
 \begin{minipage}[t]{0.5\textwidth}\raggedleft
-ÃÜ¼¶£º¹«¿ª
+å¯†çº§ï¼šå…¬å¼€
 \end{minipage}
 \end{minipage}
 \vskip 1.4cm
 \begin{minipage}[t][2cm]{\textwidth}\centering
-\hskip -1.6cm {\kai\chuhao[1]\ziju{8pt} ±±¾©½»Í¨´óÑ§}\vskip 2ex
+\hskip -1.6cm {\kai\chuhao[1]\ziju{8pt} åŒ—äº¬äº¤é€šå¤§å­¦}\vskip 2ex
 
-\hskip -1.6cm {\song\erhao[1]\ziju{4pt}  Ë¶Ê¿/²©Ê¿Ñ§Î»ÂÛÎÄ}
+\hskip -1.6cm {\song\erhao[1]\ziju{4pt}  ç¡•å£«/åšå£«å­¦ä½è®ºæ–‡}
 \end{minipage}
 
 \vskip 2cm
@@ -90,40 +90,40 @@
 
 
 \begin{minipage}[t][2cm]{\textwidth}\centering
-\hskip -1.6cm {\song\xiaosan[1]ÂÛÎÄÌâÄ¿}
+\hskip -1.6cm {\song\xiaosan[1]è®ºæ–‡é¢˜ç›®}
 \vskip 0.6cm
-\hskip -1.6cm {\song\xiaosan[1]\ziju{4pt} ÂÛÎÄÓ¢ÎÄÌâÄ¿}
+\hskip -1.6cm {\song\xiaosan[1]\ziju{4pt} è®ºæ–‡è‹±æ–‡é¢˜ç›®}
 \end{minipage}
 
 \vskip 2.4cm
 
 \begin{minipage}[t][1cm]{\textwidth}\song\sihao[1]
 \begin{minipage}[t]{0.5\textwidth}
-×÷ÕßĞÕÃû£ºXXXX
+ä½œè€…å§“åï¼šXXXX
 \vskip 0.9cm						
 
-µ¼Ê¦ĞÕÃû£ºXXXX
+å¯¼å¸ˆå§“åï¼šXXXX
 \vskip 0.9cm
-Ñ§Î»Àà±ğ£ºXXXX            			
+å­¦ä½ç±»åˆ«ï¼šXXXX            			
 \vskip 0.9cm
-Ñ§¿Æ×¨Òµ£ºXXXX 							
+å­¦ç§‘ä¸“ä¸šï¼šXXXX 							
 
 \end{minipage}\hfill
 \begin{minipage}[t]{0.5\textwidth}
-Ñ§    ºÅ£ºXXXX
+å­¦    å·ï¼šXXXX
 \vskip 0.9cm
-Ö°    ³Æ£ºXXXX
+èŒ    ç§°ï¼šXXXX
 \vskip 0.9cm
-Ñ§Î»¼¶±ğ£º²©Ê¿
+å­¦ä½çº§åˆ«ï¼šåšå£«
 \vskip 0.9cm
-ÑĞ¾¿·½Ïò£ºXXXX
+ç ”ç©¶æ–¹å‘ï¼šXXXX
 \end{minipage}
 \end{minipage}
 
 \vfill
 
 \begin{minipage}[t]{\textwidth}\centering
-\hskip -1.6cm{\sihao\song ±±¾©½»Í¨´óÑ§}
+\hskip -1.6cm{\sihao\song åŒ—äº¬äº¤é€šå¤§å­¦}
 \vskip 0.6cm
 \hskip -1.6cm\today
 \end{minipage}

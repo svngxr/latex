@@ -2,10 +2,10 @@
 \documentclass[doctor,arialtitle]{thuthesis}
 
 \usepackage{thutils}
-\usepackage{indentfirst}  %% ½Ú±êÌâºóµÚÒ»ĞĞ¶ÎËõ½ø
-\usepackage{bm}    %%%%%  ÅÅÓ¡ÊıÑ§·ûºÅºÚĞ±ÌåÊ±µ÷ÓÃ´Ëºê°ü
+\usepackage{indentfirst}  %% èŠ‚æ ‡é¢˜åç¬¬ä¸€è¡Œæ®µç¼©è¿›
+\usepackage{bm}    %%%%%  æ’å°æ•°å­¦ç¬¦å·é»‘æ–œä½“æ—¶è°ƒç”¨æ­¤å®åŒ…
 \usepackage{color}
-\usepackage{graphicx}  %%%% ÎÄÖĞ²åÈë eps Í¼ĞÎÊ±µ÷ÓÃ´Ëºê°ü£¬²åÍ¼·½·¨ 1
+\usepackage{graphicx}  %%%% æ–‡ä¸­æ’å…¥ eps å›¾å½¢æ—¶è°ƒç”¨æ­¤å®åŒ…ï¼Œæ’å›¾æ–¹æ³• 1
 %\usepackage{ccaption}
 \usepackage{booktabs}
 \usepackage{multirow}
@@ -14,11 +14,11 @@
 
 \begin{document}
 
-% ¶¨ÒåËùÓĞµÄepsÎÄ¼şÔÚ figures ×ÓÄ¿Â¼ÏÂ
+% å®šä¹‰æ‰€æœ‰çš„epsæ–‡ä»¶åœ¨ figures å­ç›®å½•ä¸‹
 \graphicspath{{figures/}}
 
 %
-%%% ·âÃæ²¿·Ö
+%%% å°é¢éƒ¨åˆ†
 \frontmatter
 \include{data/mcover}
 %\input{data/cover}
@@ -27,14 +27,14 @@
 \input{data/mack}
 \input{data/abstract}
 \mmakeabstract
-% Ä¿Â¼
+% ç›®å½•
 \tableofcontents
 %\listoffigures
-% ·ûºÅ¶ÔÕÕ±í
+% ç¬¦å·å¯¹ç…§è¡¨
 %\input{data/denotation}
 
 
-%%% ÕıÎÄ²¿·Ö
+%%% æ­£æ–‡éƒ¨åˆ†
 \mainmatter
 \include{data/chap01}
 %\include{data/chap02}
@@ -43,38 +43,38 @@
 \include{data/chap04}
 \include{data/chap05}
 %\include{data/chap07}
-%%% ÆäËü²¿·Ö
+%%% å…¶å®ƒéƒ¨åˆ†
 \backmatter
 
-% ±¾¿ÆÉúÒªÕâ¼¸¸öË÷Òı£¬ÑĞ¾¿Éú²»Òª¡£Ñ¡ÔñĞÔÁôÏÂ¡£
+% æœ¬ç§‘ç”Ÿè¦è¿™å‡ ä¸ªç´¢å¼•ï¼Œç ”ç©¶ç”Ÿä¸è¦ã€‚é€‰æ‹©æ€§ç•™ä¸‹ã€‚
 %\makeatletter
 %\ifthu@bachelor
-%  % ²åÍ¼Ë÷Òı
+%  % æ’å›¾ç´¢å¼•
 %\listoffigures
-%  % ±í¸ñË÷Òı
+%  % è¡¨æ ¼ç´¢å¼•
 %  \listoftables
-%  % ¹«Ê½Ë÷Òı
+%  % å…¬å¼ç´¢å¼•
 %c  \listofequations
 %\fi
 %\makeatother
 %
 %
-% ¸½Â¼
+% é™„å½•
 \begin{appendix}
 \input{data/appendix01}
 \end{appendix}
 %
-%% ²Î¿¼ÎÄÏ×
+%% å‚è€ƒæ–‡çŒ®
 %\bibliographystyle{thubib}
 %\bibliography{ref/refs}
-%×÷Õß¼òÀú
+%ä½œè€…ç®€å†
 \include{data/mresume}
-%ÂÛÎÄÁĞ±í
+%è®ºæ–‡åˆ—è¡¨
 \include{data/paperList}
 
 
 
-% ¸öÈË¼òÀú
+% ä¸ªäººç®€å†
 %\include{data/resume}
 
 

@@ -1,13 +1,13 @@
-%%ÑÏÕıÉùÃ÷£º´ËÄ£°åÊÇÔÚÇå»ª´óÑ§Ä£°åthuthesis¡¢BJTUTexer£¬<latex.template.bjtu@gmail.com>»ù´¡ÉÏÂÔ¾­ĞŞ¸Ä¶ø³É£¬ÓëÔ­×÷Ïà±È£¬´Ë°æ±¾Ëù×öµÄ¹¤×÷Î¢ºõÆäÎ¢£¬
-%%ËùÒÔ³ıÁËÏàÓ¦ĞŞ¸Ä²¿·ÖÖ®Íâ£¬ÆäÓà²¿·ÖµÄCopyrightÈÔ¹éÔ­×÷ÕßËùÓĞ¡£
-%%ĞŞ¸ÄÕß£º
-%%%ÃâÔğÉùÃ÷£º
-%%%1. ±¾Ä£°åµÄ·¢²¼×ñÊØ \LaTeX{} Project Public License£¬Ê¹ÓÃÇ°ÇëÈÏÕæÔÄ¶ÁĞ­ÒéÄÚÈİ¡£
-%%%2. ´ËÄ£°åÊÇÔÚÇå»ª´óÑ§²©Ê¿Ñ§Î»ÂÛÎÄÄ£°å£¬BJTUTexer<latex.template.bjtu@gmail.com>µÄ»ù´¡ÉÏÂÔ¾­ĞŞ¸ÄÀ´£¬²¢·ÇÔ­´´£¬ÒÑÔÚ.cfgºÍ.clsÁ½¸öÎÄ¼şÖĞÉùÃ÷¡£
-%%%3. ±¾Ä£°åÖ»Ìá¹©¸ø½»´óµÄÑ§ÉúÃÇĞ´±ÏÒµÂÛÎÄÖ®ÓÃ£¬Æä¸ñÊ½ÒÑ¾¡Á¿ÓëÑĞ¾¿ÉúÔºËù¹æ¶¨µÄ¸ñÊ½±£³ÖÒ»ÖÂ£¬
-%%%   µ«²»±£Ö¤¸ñÊ½Éó²éÊ±Ò»¶¨ÄÜÍ¨¹ı£¬Èç³öÏÖ¸ñÊ½ÎÊÌâ£¬Óë±¾Ä£°åĞŞ¸ÄÕß¸ÅÎŞ¹ØÏµ
-%%%4. ÈÎºÎ¸öÈË»ò×éÖ¯ÒÔ±¾Ä£°åÎª»ù´¡½øĞĞĞŞ¸Ä¡¢À©Õ¹¶øÉú³ÉµÄĞÂµÄ×¨ÓÃÄ£°å£¬ÇëÑÏ¸ñ×ñ
-%%%   ÊØ \LaTeX{} Project Public License Ğ­Òé¡£ÓÉÓÚÎ¥·¸Ğ­Òé¶øÒıÆğµÄÈÎºÎ¾À·×Õù¶Ë¾ùÓë±¾Ä£°åĞŞ¸ÄÕßÎŞ¹Ø¡£
+%%ä¸¥æ­£å£°æ˜ï¼šæ­¤æ¨¡æ¿æ˜¯åœ¨æ¸…åå¤§å­¦æ¨¡æ¿thuthesisã€BJTUTexerï¼Œ<latex.template.bjtu@gmail.com>åŸºç¡€ä¸Šç•¥ç»ä¿®æ”¹è€Œæˆï¼Œä¸åŸä½œç›¸æ¯”ï¼Œæ­¤ç‰ˆæœ¬æ‰€åšçš„å·¥ä½œå¾®ä¹å…¶å¾®ï¼Œ
+%%æ‰€ä»¥é™¤äº†ç›¸åº”ä¿®æ”¹éƒ¨åˆ†ä¹‹å¤–ï¼Œå…¶ä½™éƒ¨åˆ†çš„Copyrightä»å½’åŸä½œè€…æ‰€æœ‰ã€‚
+%%ä¿®æ”¹è€…ï¼š
+%%%å…è´£å£°æ˜ï¼š
+%%%1. æœ¬æ¨¡æ¿çš„å‘å¸ƒéµå®ˆ \LaTeX{} Project Public Licenseï¼Œä½¿ç”¨å‰è¯·è®¤çœŸé˜…è¯»åè®®å†…å®¹ã€‚
+%%%2. æ­¤æ¨¡æ¿æ˜¯åœ¨æ¸…åå¤§å­¦åšå£«å­¦ä½è®ºæ–‡æ¨¡æ¿ï¼ŒBJTUTexer<latex.template.bjtu@gmail.com>çš„åŸºç¡€ä¸Šç•¥ç»ä¿®æ”¹æ¥ï¼Œå¹¶éåŸåˆ›ï¼Œå·²åœ¨.cfgå’Œ.clsä¸¤ä¸ªæ–‡ä»¶ä¸­å£°æ˜ã€‚
+%%%3. æœ¬æ¨¡æ¿åªæä¾›ç»™äº¤å¤§çš„å­¦ç”Ÿä»¬å†™æ¯•ä¸šè®ºæ–‡ä¹‹ç”¨ï¼Œå…¶æ ¼å¼å·²å°½é‡ä¸ç ”ç©¶ç”Ÿé™¢æ‰€è§„å®šçš„æ ¼å¼ä¿æŒä¸€è‡´ï¼Œ
+%%%   ä½†ä¸ä¿è¯æ ¼å¼å®¡æŸ¥æ—¶ä¸€å®šèƒ½é€šè¿‡ï¼Œå¦‚å‡ºç°æ ¼å¼é—®é¢˜ï¼Œä¸æœ¬æ¨¡æ¿ä¿®æ”¹è€…æ¦‚æ— å…³ç³»
+%%%4. ä»»ä½•ä¸ªäººæˆ–ç»„ç»‡ä»¥æœ¬æ¨¡æ¿ä¸ºåŸºç¡€è¿›è¡Œä¿®æ”¹ã€æ‰©å±•è€Œç”Ÿæˆçš„æ–°çš„ä¸“ç”¨æ¨¡æ¿ï¼Œè¯·ä¸¥æ ¼éµ
+%%%   å®ˆ \LaTeX{} Project Public License åè®®ã€‚ç”±äºè¿çŠ¯åè®®è€Œå¼•èµ·çš„ä»»ä½•çº çº·äº‰ç«¯å‡ä¸æœ¬æ¨¡æ¿ä¿®æ”¹è€…æ— å…³ã€‚
 
 %%This is file `thuthesis.cls',
 %% generated with the docstrip utility.
@@ -67,7 +67,7 @@
 \newif\ifthu@arialtitle
 \DeclareOption{arialtitle}{\thu@arialtitletrue}
 \DeclareOption*{\PassOptionsToClass{\CurrentOption}{book}}
-\ExecuteOptions{gbk,arialtitle}
+\ExecuteOptions{utf,arialtitle}
 \ProcessOptions\relax
 \LoadClass[12pt,a4paper,openany]{book}
 \ifthu@bachelor\relax\else
@@ -115,8 +115,8 @@
   \setCJKfamilyfont{hei}{Adobe Heiti Std}
   \setCJKfamilyfont{fs}{Adobe Fangsong Std}
   \setCJKfamilyfont{kai}{Adobe Kaiti Std}
-  \setCJKfamilyfont{li}{Adobe Kaiti Std} % todo: ÓÃÁ¥Êé×ÖÌå´úÌæ
-  \setCJKfamilyfont{you}{Adobe Kaiti Std} % todo: ÓÃÓ×Ô²×ÖÌå´úÌæ
+  \setCJKfamilyfont{li}{Adobe Kaiti Std} % todo: ç”¨éš¶ä¹¦å­—ä½“ä»£æ›¿
+  \setCJKfamilyfont{you}{Adobe Kaiti Std} % todo: ç”¨å¹¼åœ†å­—ä½“ä»£æ›¿
 
   \setmainfont{Times New Roman}
   \setsansfont{Arial}
@@ -124,7 +124,7 @@
 \else
   \RequirePackage{CJK}
   \RequirePackage{CJKnumb}
-  \ifthu@GBK % CJKpunct ÔÚ UTF ÏÂ¹¤×÷µÄ²»ºÃ¡£
+  \ifthu@GBK % CJKpunct åœ¨ UTF ä¸‹å·¥ä½œçš„ä¸å¥½ã€‚
     \IfFileExists{CJKpunct.sty}%
                  {\RequirePackage{CJKpunct}}%
                  {\ClassWarning{thuthesis}{no CJKpunct.sty availiable!}}
@@ -182,17 +182,17 @@
 \renewcommand\backmatter{%
   \if@openright\cleardoublepage\else\clearpage\fi
   \@mainmattertrue}
-\newcommand{\song}{\CJKfamily{song}}    % ËÎÌå
+\newcommand{\song}{\CJKfamily{song}}    % å®‹ä½“
 \def\songti{\song}
-\newcommand{\fs}{\CJKfamily{fs}}        % ·ÂËÎÌå
+\newcommand{\fs}{\CJKfamily{fs}}        % ä»¿å®‹ä½“
 \def\fangsong{\fs}
-\newcommand{\kai}{\CJKfamily{kai}}      % ¿¬Ìå
+\newcommand{\kai}{\CJKfamily{kai}}      % æ¥·ä½“
 \def\kaishu{\kai}
-\newcommand{\hei}{\CJKfamily{hei}}      % ºÚÌå
+\newcommand{\hei}{\CJKfamily{hei}}      % é»‘ä½“
 \def\heiti{\hei}
-\newcommand{\li}{\CJKfamily{li}}        % Á¥Êé
+\newcommand{\li}{\CJKfamily{li}}        % éš¶ä¹¦
 \def\lishu{\li}
-\newcommand{\you}{\CJKfamily{you}}      % Ó×Ô²
+\newcommand{\you}{\CJKfamily{you}}      % å¹¼åœ†
 \def\youyuan{\you}
 \newlength\thu@linespace
 \newcommand{\thu@choosefont}[2]{%
@@ -249,14 +249,14 @@
 %%  \setlength{\headsep}{0.5cm}
 %%  \addtolength{\textheight}{-8.6cm}
 %%\fi
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%ÏÂÃæÊÇ½»´óµÄÒ³ÃæÉèÖÃ
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%ä¸‹é¢æ˜¯äº¤å¤§çš„é¡µé¢è®¾ç½®
 \setlength{\textwidth}{\paperwidth}
 \setlength{\textheight}{\paperheight}
 \setlength\marginparwidth{0cm}
 \setlength\marginparsep{0cm}
 \addtolength{\textwidth}{-6.0cm}
-\setlength{\oddsidemargin}{3.5cm-1in}%%zhung ding xian 1.0cm+2.5cm margin£¬ÆæÊıÒ³(ÊéµÄÓÒÊÖÒ³)×ó±ß¾à
-\setlength{\evensidemargin}{2.5cm-1in}%%Å¼ÊıÒ³(ÊéµÄ×óÊÖÒ³)×ó±ß¾à£¬Ó¦¸ÃµÈÓÚÆæÊıÒ³µÄÓÒ±ß¾à
+\setlength{\oddsidemargin}{3.5cm-1in}%%zhung ding xian 1.0cm+2.5cm marginï¼Œå¥‡æ•°é¡µ(ä¹¦çš„å³æ‰‹é¡µ)å·¦è¾¹è·
+\setlength{\evensidemargin}{2.5cm-1in}%%å¶æ•°é¡µ(ä¹¦çš„å·¦æ‰‹é¡µ)å·¦è¾¹è·ï¼Œåº”è¯¥ç­‰äºå¥‡æ•°é¡µçš„å³è¾¹è·
 \setlength{\headheight}{20pt}
 \setlength{\topskip}{0pt}
 \setlength{\skip\footins}{15pt}
@@ -297,7 +297,7 @@
 %%  \def\@oddfoot{\hfil\wuhao\thepage\hfil}
 %%  \let\@evenfoot=\@oddfoot}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%the following is for oneside print
-%%ÒÔÏÂÊÇµ¥Ãæ´òÓ¡Ê±µÄÒ³Ã¼ÉèÖÃ£¬ÂÛÎÄÒ³ÊıÉÙÓÚ60Ò³Ê±Ê¹ÓÃ£¬ËùÒÔÄ¬ÈÏÊÇÊ¹ÓÃË«Ãæ´òÓ¡
+%%ä»¥ä¸‹æ˜¯å•é¢æ‰“å°æ—¶çš„é¡µçœ‰è®¾ç½®ï¼Œè®ºæ–‡é¡µæ•°å°‘äº60é¡µæ—¶ä½¿ç”¨ï¼Œæ‰€ä»¥é»˜è®¤æ˜¯ä½¿ç”¨åŒé¢æ‰“å°
 %%\def\ps@thu@headings{%
 %%  \def\@oddhead{\vbox to\headheight{%
 %%      \hb@xt@\textwidth{\thu@schoolename\thu@doctor\hfill\wuhao\song\leftmark}%
@@ -310,7 +310,7 @@
 %%  \def\@oddfoot{\hfil\wuhao\thepage\hfil}
 %%  \let\@evenfoot=\@oddfoot}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%the following is for twoside print
-%%%%ÒÔÏÂÊÇË«Ãæ´òÓ¡Ê±µÄÒ³Ã¼ÉèÖÃ£¬ÂÛÎÄÒ³Êı´óÓÚ60Ò³Ê±Ê¹ÓÃ£¬ÊÇÄ¬ÈÏÉèÖÃ
+%%%%ä»¥ä¸‹æ˜¯åŒé¢æ‰“å°æ—¶çš„é¡µçœ‰è®¾ç½®ï¼Œè®ºæ–‡é¡µæ•°å¤§äº60é¡µæ—¶ä½¿ç”¨ï¼Œæ˜¯é»˜è®¤è®¾ç½®
 \def\ps@thu@headings{%
   \def\@oddhead{\vbox to\headheight{%
       \hb@xt@\textwidth{\wuhao\song\hfill\leftmark\hfill}%
@@ -328,7 +328,7 @@
   \def\CJK@spaceChar{\Unicode{48}{7}}
 \else
   \ifthu@UTF
-    \def\CJK@spaceChar{\CJKchar{"080}{"080}}
+    \def\CJK@spaceChar{\Unicode{"030}{"000}}
   \fi
   \ifthu@GBK
     \def\CJK@spaceChar{\CJKchar{"0A1}{"0A1}}
@@ -477,9 +477,9 @@
    \hei\csname thu@title@font\endcsname\sanhao[1]
    \ifthu@bachelor\xiaosan\else
      \def\@tempa{#1}
-     \def\@tempb{\eabstractname}%%%%%%%%%%%%%%%%%%%%%%ÕâÀïÊÇÉèÖÃabstractÓ¢ÎÄÃûµÄ×ÖÌå
-     %%%\ifx\@tempa\@tempb\bfseries\fi%%%Çå»ªµÄ¸ñÊ½
-     \ifx\@tempa\@tempb\normalfont\sanhao[1]\fi%%½»´óµÄ¸ñÊ½£¬times ÈıºÅ×ÖÌå
+     \def\@tempb{\eabstractname}%%%%%%%%%%%%%%%%%%%%%%è¿™é‡Œæ˜¯è®¾ç½®abstractè‹±æ–‡åçš„å­—ä½“
+     %%%\ifx\@tempa\@tempb\bfseries\fi%%%æ¸…åçš„æ ¼å¼
+     \ifx\@tempa\@tempb\normalfont\sanhao[1]\fi%%äº¤å¤§çš„æ ¼å¼ï¼Œtimes ä¸‰å·å­—ä½“
    \fi
    \interlinepenalty\@M
    #1\par\nobreak
@@ -513,7 +513,7 @@
   \fi}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%new commond
 %%\RequirePackage{CJKnumb}
-%%\newcommand{\m@chaptername}{µÚ\CJKnumber{\thechapter}ÕÂ}
+%%\newcommand{\m@chaptername}{ç¬¬\CJKnumber{\thechapter}ç« }
 %%\newcommand{\mchapter}[1]{{\chaptername\sanhao[1]\thu@chapter*{#1}}}
 \newcommand{\mmchapter}[1]{\thu@chapter*{#1}}
 \newcommand{\mmchapter}{\thu@chapter*}
@@ -542,9 +542,9 @@
 \ifthu@arialtoc
   \def\thu@toc@font{\sffamily}
 \fi
-\def\@pnumwidth{2em} % Õâ¸ö²ÎÊıÃ»ÓÃÁË
+\def\@pnumwidth{2em} % è¿™ä¸ªå‚æ•°æ²¡ç”¨äº†
 \def\@tocrmarg{2em}
-\def\@dotsep{1} % Ä¿Â¼µã¼äµÄ¾àÀë
+\def\@dotsep{1} % ç›®å½•ç‚¹é—´çš„è·ç¦»
 \def\@dottedtocline#1#2#3#4#5{%
   \ifnum #1>\c@tocdepth \else
     \vskip \z@ \@plus.2\p@
@@ -559,7 +559,7 @@
     \nobreak{\normalfont \normalcolor #5}%
     \par}%
   \fi}
-%%\renewcommand*\l@chapter[2]{%%%%%%%%%%%%ÕâÊÇÇå»ªµÄÔ­¸ñÊ½£¬µ«ÊÇ¶ÔBJTUµÄÊı×ÖÕÂĞòºÅºóÃæ»áÓĞ´óµÄ¿Õ¸ñ
+%%\renewcommand*\l@chapter[2]{%%%%%%%%%%%%è¿™æ˜¯æ¸…åçš„åŸæ ¼å¼ï¼Œä½†æ˜¯å¯¹BJTUçš„æ•°å­—ç« åºå·åé¢ä¼šæœ‰å¤§çš„ç©ºæ ¼
 %%  \ifnum \c@tocdepth >\m@ne
 %%    \addpenalty{-\@highpenalty}%
 %%    \vskip 4bp \@plus\p@
@@ -576,12 +576,12 @@
 %%      \penalty\@highpenalty
 %%    \endgroup
 %%  \fi}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%½»´óµÄ¸ñÊ½£¬ÊÔĞĞ
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%äº¤å¤§çš„æ ¼å¼ï¼Œè¯•è¡Œ
 \renewcommand*\l@chapter[2]{%
   \ifnum \c@tocdepth >\m@ne
     \addpenalty{-\@highpenalty}%
     \vskip 4bp \@plus\p@
-    \setlength\@tempdima{1.5em}%%%%%%Èç¹ûÓÃÇå»ª¸ñÊ½¡°µÚ1ÕÂ¡±£¬ÔòÓ¦Éè¶¨Îª4em
+    \setlength\@tempdima{1.5em}%%%%%%å¦‚æœç”¨æ¸…åæ ¼å¼â€œç¬¬1ç« â€ï¼Œåˆ™åº”è®¾å®šä¸º4em
     \begingroup
       \parindent \z@ \rightskip \@pnumwidth
       \parfillskip -\@pnumwidth
@@ -594,7 +594,7 @@
       \penalty\@highpenalty
     \endgroup
   \fi}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%½»´ó¸ñÊ½end
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%äº¤å¤§æ ¼å¼end
 \renewcommand*\l@section{\@dottedtocline{1}{\ifthu@bachelor 1.0em\else 1.2em\fi}{2.1em}}
 \renewcommand*\l@subsection{\@dottedtocline{2}{\ifthu@bachelor 1.6em\else 2em\fi}{3em}}
 \renewcommand*\l@subsubsection{\@dottedtocline{3}{\ifthu@bachelor 2.4em\else 3.5em\fi}{3.8em}}
@@ -638,7 +638,7 @@
 \newenvironment{cabstract}{\collect@body\thu@@cabstract}{}
 \newcommand{\thu@@eabstract}[1]{\long\gdef\thu@eabstract{#1}}
 \newenvironment{eabstract}{\collect@body\thu@@eabstract}{}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%½»´óµÄĞò
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%äº¤å¤§çš„åº
 \newcommand{\thu@@cxu}[1]{\long\gdef\thu@cxu{#1}}
 \newenvironment{cxu}{\collect@body\thu@@cxu}{}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -656,7 +656,7 @@
         \expandafter\csname thu@#1\expandafter\endcsname\expandafter{\reserved@a}}}}
 \thu@parse@keywords{ckeywords}
 \thu@parse@keywords{ekeywords}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%¶¨Òå·ÖÀàºÅÃüÁî
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%å®šä¹‰åˆ†ç±»å·å‘½ä»¤
 \thu@parse@keywords{cclassno}
 \thu@parse@keywords{eclassno}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -831,14 +831,14 @@
   \else
     \pagestyle{thu@headings}
   \fi
-  \pagenumbering{roman}%½»´óµÄÓÃĞ¡Ğ´ÂŞÂí×ÖÄ¸
-   %%%%\thu@cabstract%%ÕâÊÇÇå»ªµÄ¸ñÊ½£¬Ç°ÃæÎŞ¡°ÕªÒª¡±Ò»´Ê£¬ÏÂÃæµÄÊÇ½»´óµÄ¸ñÊ½
+  \pagenumbering{roman}%äº¤å¤§çš„ç”¨å°å†™ç½—é©¬å­—æ¯
+   %%%%\thu@cabstract%%è¿™æ˜¯æ¸…åçš„æ ¼å¼ï¼Œå‰é¢æ— â€œæ‘˜è¦â€ä¸€è¯ï¼Œä¸‹é¢çš„æ˜¯äº¤å¤§çš„æ ¼å¼
   {\setlength{\parindent}{0pt}\song\xiaosi\textbf{\mcabstractname\hskip 4pt}}\thu@cabstract
   \vskip12bp
   \setbox0=\hbox{{\song\textbf{\thu@ckeywords@title}}}
   \ifthu@bachelor\indent\else\noindent\hangindent\wd0\hangafter1\fi
     \box0\thu@ckeywords
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%·ÖÀàºÅ
+    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%åˆ†ç±»å·
     \vskip 5bp
   \setbox0=\hbox{{\song\textbf{\thu@cclassno@title}}}
   \ifthu@bachelor\indent\else\noindent\hangindent\wd0\hangafter1\fi
@@ -846,14 +846,14 @@
     %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
   %%\thu@chapter*[]{\eabstractname} % no tocline
   \thu@chapter*{\eabstractname} % tocline
-  %%%%\thu@eabstract%%ÕâÊÇÇå»ªµÄ¸ñÊ½£¬Ç°ÃæÎŞ¡°ABSTRACT¡±Ò»´Ê£¬ÏÂÃæµÄÊÇ½»´óµÄ¸ñÊ½
+  %%%%\thu@eabstract%%è¿™æ˜¯æ¸…åçš„æ ¼å¼ï¼Œå‰é¢æ— â€œABSTRACTâ€ä¸€è¯ï¼Œä¸‹é¢çš„æ˜¯äº¤å¤§çš„æ ¼å¼
   {\setlength{\parindent}{0pt}\song\xiaosi\textbf{ABSTRACT:\hskip 2pt}}\thu@eabstract
   \vskip 12bp
   %%%\setbox0=\hbox{\textbf{Key words:\enskip}}
   \setbox0=\hbox{\textbf{KEYWORDS:\enskip}}
   \ifthu@bachelor\indent\else\noindent\hangindent\wd0\hangafter1\fi
     \box0\thu@ekeywords
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%Ó¢ÎÄ·ÖÀàºÅ
+    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%è‹±æ–‡åˆ†ç±»å·
     \vskip5bp
   \setbox0=\hbox{\textbf{CLASSNO:\enskip}}
   \ifthu@bachelor\indent\else\noindent\hangindent\wd0\hangafter1\fi
@@ -861,7 +861,7 @@
   }
   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
  \newcommand\mmakeabstract{\thu@makeabstract}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%½»´óµÄĞò
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%äº¤å¤§çš„åº
 %%\newcommand{\thu@@cxu}[1]{\long\gdef\thu@cxu{#1}}
 %%\newenvironment{cxu}{\collect@body\thu@@cxu}{}
 \newcommand{\thu@makexu}{%
@@ -873,9 +873,9 @@
   \else
     \pagestyle{thu@headings}
   \fi
-  %%\pagenumbering{roman}%½»´óµÄÓÃĞ¡Ğ´ÂŞÂí×ÖÄ¸
+  %%\pagenumbering{roman}%äº¤å¤§çš„ç”¨å°å†™ç½—é©¬å­—æ¯
   \thu@cxu}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%½»´óµÄÖÂĞ»£¬Ä¿Ç°²»ÄÜÕı³£¹¤×÷£¬ËùÒÔ»»ÁíÒ»ÖÖ·½Ê½´¦Àí£¬¼ûÀı×Ó
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%äº¤å¤§çš„è‡´è°¢ï¼Œç›®å‰ä¸èƒ½æ­£å¸¸å·¥ä½œï¼Œæ‰€ä»¥æ¢å¦ä¸€ç§æ–¹å¼å¤„ç†ï¼Œè§ä¾‹å­
 \newenvironment{bjtuack}{%
   \ifthu@bachelor
     \thu@chapter*[]{\thu@ackname}
@@ -912,15 +912,15 @@
   \noindent\begin{list}{}%
     {\vskip-30bp\xiaosi[1.6]
      \renewcommand\makelabel[1]{##1\hfil}
-     \setlength{\labelwidth}{#1} % ±êÇ©ºĞ×Ó¿í¶È
-     \setlength{\labelsep}{0.5cm} % ±êÇ©ÓëÁĞ±íÎÄ±¾¾àÀë
-     \setlength{\itemindent}{0cm} % ±êÇ©Ëõ½øÁ¿
-     \setlength{\leftmargin}{\labelwidth+\labelsep} % ×ó±ß½ç
+     \setlength{\labelwidth}{#1} % æ ‡ç­¾ç›’å­å®½åº¦
+     \setlength{\labelsep}{0.5cm} % æ ‡ç­¾ä¸åˆ—è¡¨æ–‡æœ¬è·ç¦»
+     \setlength{\itemindent}{0cm} % æ ‡ç­¾ç¼©è¿›é‡
+     \setlength{\leftmargin}{\labelwidth+\labelsep} % å·¦è¾¹ç•Œ
      \setlength{\rightmargin}{0cm}
-     \setlength{\parsep}{0cm} % ¶ÎÂä¼ä¾à
-     \setlength{\itemsep}{0cm} % ±êÇ©¼ä¾à
-    \setlength{\listparindent}{0cm} % ¶ÎÂäËõ½øÁ¿
-    \setlength{\topsep}{0pt} % ±êÇ©ÓëÉÏÎÄµÄ¼ä¾à
+     \setlength{\parsep}{0cm} % æ®µè½é—´è·
+     \setlength{\itemsep}{0cm} % æ ‡ç­¾é—´è·
+    \setlength{\listparindent}{0cm} % æ®µè½ç¼©è¿›é‡
+    \setlength{\topsep}{0pt} % æ ‡ç­¾ä¸ä¸Šæ–‡çš„é—´è·
    }}{\end{list}}
 \newenvironment{ack}{%
   \ifthu@bachelor
@@ -1072,7 +1072,12 @@
 \else
   \def\thu@beginCJK{%
     \thu@fixselectfont%
-    \begin{CJK*}{GBK}{song}\CJKindent}
+    \ifthu@UTF
+      \begin{CJK*}{UTF8}{song}%
+    \else
+      \begin{CJK*}{GBK}{song}%
+    \fi
+    \CJKindent}
   \def\thu@endCJK{\clearpage\end{CJK*}}
   \let\thu@begindocumenthook\@begindocumenthook
   \let\thu@enddocumenthook\@enddocumenthook

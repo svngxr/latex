@@ -1,13 +1,13 @@
-%%ÑÏÕıÉùÃ÷£º´ËÄ£°åÊÇÔÚÇå»ª´óÑ§Ä£°åthuthesis¡¢BJTUTexer£¬<latex.template.bjtu@gmail.com>»ù´¡ÉÏÂÔ¾­ĞŞ¸Ä¶ø³É£¬ÓëÔ­×÷Ïà±È£¬´Ë°æ±¾Ëù×öµÄ¹¤×÷Î¢ºõÆäÎ¢£¬
-%%ËùÒÔ³ıÁËÏàÓ¦ĞŞ¸Ä²¿·ÖÖ®Íâ£¬ÆäÓà²¿·ÖµÄCopyrightÈÔ¹éÔ­×÷ÕßËùÓĞ¡£
-%%ĞŞ¸ÄÕß£º
-%%%ÃâÔğÉùÃ÷£º
-%%%1. ±¾Ä£°åµÄ·¢²¼×ñÊØ \LaTeX{} Project Public License£¬Ê¹ÓÃÇ°ÇëÈÏÕæÔÄ¶ÁĞ­ÒéÄÚÈİ¡£
-%%%2. ´ËÄ£°åÊÇÔÚÇå»ª´óÑ§²©Ê¿Ñ§Î»ÂÛÎÄÄ£°å£¬BJTUTexer<latex.template.bjtu@gmail.com>µÄ»ù´¡ÉÏÂÔ¾­ĞŞ¸ÄÀ´£¬²¢·ÇÔ­´´£¬ÒÑÔÚ.cfgºÍ.clsÁ½¸öÎÄ¼şÖĞÉùÃ÷¡£
-%%%3. ±¾Ä£°åÖ»Ìá¹©¸ø½»´óµÄÑ§ÉúÃÇĞ´±ÏÒµÂÛÎÄÖ®ÓÃ£¬Æä¸ñÊ½ÒÑ¾¡Á¿ÓëÑĞ¾¿ÉúÔºËù¹æ¶¨µÄ¸ñÊ½±£³ÖÒ»ÖÂ£¬
-%%%   µ«²»±£Ö¤¸ñÊ½Éó²éÊ±Ò»¶¨ÄÜÍ¨¹ı£¬Èç³öÏÖ¸ñÊ½ÎÊÌâ£¬Óë±¾Ä£°åĞŞ¸ÄÕß¸ÅÎŞ¹ØÏµ
-%%%4. ÈÎºÎ¸öÈË»ò×éÖ¯ÒÔ±¾Ä£°åÎª»ù´¡½øĞĞĞŞ¸Ä¡¢À©Õ¹¶øÉú³ÉµÄĞÂµÄ×¨ÓÃÄ£°å£¬ÇëÑÏ¸ñ×ñ
-%%%   ÊØ \LaTeX{} Project Public License Ğ­Òé¡£ÓÉÓÚÎ¥·¸Ğ­Òé¶øÒıÆğµÄÈÎºÎ¾À·×Õù¶Ë¾ùÓë±¾Ä£°åĞŞ¸ÄÕßÎŞ¹Ø¡£
+%%ä¸¥æ­£å£°æ˜ï¼šæ­¤æ¨¡æ¿æ˜¯åœ¨æ¸…åå¤§å­¦æ¨¡æ¿thuthesisã€BJTUTexerï¼Œ<latex.template.bjtu@gmail.com>åŸºç¡€ä¸Šç•¥ç»ä¿®æ”¹è€Œæˆï¼Œä¸åŸä½œç›¸æ¯”ï¼Œæ­¤ç‰ˆæœ¬æ‰€åšçš„å·¥ä½œå¾®ä¹å…¶å¾®ï¼Œ
+%%æ‰€ä»¥é™¤äº†ç›¸åº”ä¿®æ”¹éƒ¨åˆ†ä¹‹å¤–ï¼Œå…¶ä½™éƒ¨åˆ†çš„Copyrightä»å½’åŸä½œè€…æ‰€æœ‰ã€‚
+%%ä¿®æ”¹è€…ï¼š
+%%%å…è´£å£°æ˜ï¼š
+%%%1. æœ¬æ¨¡æ¿çš„å‘å¸ƒéµå®ˆ \LaTeX{} Project Public Licenseï¼Œä½¿ç”¨å‰è¯·è®¤çœŸé˜…è¯»åè®®å†…å®¹ã€‚
+%%%2. æ­¤æ¨¡æ¿æ˜¯åœ¨æ¸…åå¤§å­¦åšå£«å­¦ä½è®ºæ–‡æ¨¡æ¿ï¼ŒBJTUTexer<latex.template.bjtu@gmail.com>çš„åŸºç¡€ä¸Šç•¥ç»ä¿®æ”¹æ¥ï¼Œå¹¶éåŸåˆ›ï¼Œå·²åœ¨.cfgå’Œ.clsä¸¤ä¸ªæ–‡ä»¶ä¸­å£°æ˜ã€‚
+%%%3. æœ¬æ¨¡æ¿åªæä¾›ç»™äº¤å¤§çš„å­¦ç”Ÿä»¬å†™æ¯•ä¸šè®ºæ–‡ä¹‹ç”¨ï¼Œå…¶æ ¼å¼å·²å°½é‡ä¸ç ”ç©¶ç”Ÿé™¢æ‰€è§„å®šçš„æ ¼å¼ä¿æŒä¸€è‡´ï¼Œ
+%%%   ä½†ä¸ä¿è¯æ ¼å¼å®¡æŸ¥æ—¶ä¸€å®šèƒ½é€šè¿‡ï¼Œå¦‚å‡ºç°æ ¼å¼é—®é¢˜ï¼Œä¸æœ¬æ¨¡æ¿ä¿®æ”¹è€…æ¦‚æ— å…³ç³»
+%%%4. ä»»ä½•ä¸ªäººæˆ–ç»„ç»‡ä»¥æœ¬æ¨¡æ¿ä¸ºåŸºç¡€è¿›è¡Œä¿®æ”¹ã€æ‰©å±•è€Œç”Ÿæˆçš„æ–°çš„ä¸“ç”¨æ¨¡æ¿ï¼Œè¯·ä¸¥æ ¼éµ
+%%%   å®ˆ \LaTeX{} Project Public License åè®®ã€‚ç”±äºè¿çŠ¯åè®®è€Œå¼•èµ·çš„ä»»ä½•çº çº·äº‰ç«¯å‡ä¸æœ¬æ¨¡æ¿ä¿®æ”¹è€…æ— å…³ã€‚
 
 %% This is file `thuthesis.cfg',
 %% generated with the docstrip utility.
@@ -37,59 +37,59 @@
 \ProvidesFile{thuthesis.cfg}
 [2008/02/28 4.5.1 Tsinghua University Thesis Template]
 \theoremsymbol{\ensuremath{\square}}
-\newtheorem*{proof}{Ö¤Ã÷}
+\newtheorem*{proof}{è¯æ˜}
 \theoremstyle{plain}
 \theoremsymbol{}
-\theoremseparator{£º}
-\newtheorem{assumption}{¼ÙÉè}[chapter]
-\newtheorem{definition}{¶¨Òå}[chapter]
-\newtheorem{proposition}{ÃüÌâ}[chapter]
-\newtheorem{lemma}{ÒıÀí}[chapter]
-\newtheorem{theorem}{¶¨Àí}[chapter]
-\newtheorem{axiom}{¹«Àí}[chapter]
-\newtheorem{corollary}{ÍÆÂÛ}[chapter]
-\newtheorem{exercise}{Á·Ï°}[chapter]
-\newtheorem{example}{Àı}[chapter]
-\newtheorem{remark}{×¢ÊÍ}[chapter]
-\newtheorem{problem}{ÎÊÌâ}[chapter]
-\newtheorem{conjecture}{²ÂÏë}[chapter]
-\renewcommand\contentsname{Ä¿\hspace{1em}Â¼}
-\renewcommand\listfigurename{²åÍ¼Ë÷Òı}
-\renewcommand\listtablename{±í¸ñË÷Òı}
-\newcommand\listequationname{¹«Ê½Ë÷Òı}
-\newcommand\equationname{¹«Ê½}
-\renewcommand\bibname{²Î¿¼ÎÄÏ×}
-\renewcommand\indexname{Ë÷Òı}
-\renewcommand\figurename{Í¼}
-\renewcommand\tablename{±í}
-\newcommand\CJKprepartname{µÚ}
-\newcommand\CJKpartname{²¿·Ö}
+\theoremseparator{ï¼š}
+\newtheorem{assumption}{å‡è®¾}[chapter]
+\newtheorem{definition}{å®šä¹‰}[chapter]
+\newtheorem{proposition}{å‘½é¢˜}[chapter]
+\newtheorem{lemma}{å¼•ç†}[chapter]
+\newtheorem{theorem}{å®šç†}[chapter]
+\newtheorem{axiom}{å…¬ç†}[chapter]
+\newtheorem{corollary}{æ¨è®º}[chapter]
+\newtheorem{exercise}{ç»ƒä¹ }[chapter]
+\newtheorem{example}{ä¾‹}[chapter]
+\newtheorem{remark}{æ³¨é‡Š}[chapter]
+\newtheorem{problem}{é—®é¢˜}[chapter]
+\newtheorem{conjecture}{çŒœæƒ³}[chapter]
+\renewcommand\contentsname{ç›®\hspace{1em}å½•}
+\renewcommand\listfigurename{æ’å›¾ç´¢å¼•}
+\renewcommand\listtablename{è¡¨æ ¼ç´¢å¼•}
+\newcommand\listequationname{å…¬å¼ç´¢å¼•}
+\newcommand\equationname{å…¬å¼}
+\renewcommand\bibname{å‚è€ƒæ–‡çŒ®}
+\renewcommand\indexname{ç´¢å¼•}
+\renewcommand\figurename{å›¾}
+\renewcommand\tablename{è¡¨}
+\newcommand\CJKprepartname{ç¬¬}
+\newcommand\CJKpartname{éƒ¨åˆ†}
 \newcommand\CJKthepart{\CJKnumber{\@arabic\c@part}}
-\newcommand\CJKprechaptername{µÚ}
-\newcommand\CJKchaptername{ÕÂ}
-%%\newcommand\CJKthechapter{\CJKnumber{\@arabic\c@chapter}}%%ÕâÊÇ¡°µÚÒ»ÕÂ¡±µÄ¸ñÊ½
-%%\newcommand\CJKthechapter{\CJKnumber{\@arabic\c@chapter}}%%ÕâÊÇ¡°µÚ 1 ÕÂ¡±µÄ¸ñÊ½
-\newcommand\CJKthechapter{\@arabic\c@chapter}%%Ö»ÓĞÊı×Ö¡°1¡±£¬Ã»ÓĞÇ°ºóµÄÁ½¸ö×Ö£¬BJTU²ÉÓÃ´Ë¸ñÊ½
-%%\renewcommand\chaptername{\CJKprechaptername~\CJKthechapter~\CJKchaptername}%%ÏÔÊ¾Îª¡°µÚXXÕÂ¡±µÄ¸ñÊ½£¬XX¿ÉÒÔÎª¡°1¡±»ò¡°Ò»¡±
-\renewcommand\chaptername{\CJKthechapter}%%Ö»ÏÔÊ¾Êı×ÖÕÂ½ÚºÅ£¬BJTU¸ñÊ½£¬¸öÈËÈÏÎªÃ»ÓĞ¡°µÚÒ»ÕÂ¡±¸ñÊ½ÕıÊ½
-\renewcommand\appendixname{¸½Â¼}
+\newcommand\CJKprechaptername{ç¬¬}
+\newcommand\CJKchaptername{ç« }
+%%\newcommand\CJKthechapter{\CJKnumber{\@arabic\c@chapter}}%%è¿™æ˜¯â€œç¬¬ä¸€ç« â€çš„æ ¼å¼
+%%\newcommand\CJKthechapter{\CJKnumber{\@arabic\c@chapter}}%%è¿™æ˜¯â€œç¬¬ 1 ç« â€çš„æ ¼å¼
+\newcommand\CJKthechapter{\@arabic\c@chapter}%%åªæœ‰æ•°å­—â€œ1â€ï¼Œæ²¡æœ‰å‰åçš„ä¸¤ä¸ªå­—ï¼ŒBJTUé‡‡ç”¨æ­¤æ ¼å¼
+%%\renewcommand\chaptername{\CJKprechaptername~\CJKthechapter~\CJKchaptername}%%æ˜¾ç¤ºä¸ºâ€œç¬¬XXç« â€çš„æ ¼å¼ï¼ŒXXå¯ä»¥ä¸ºâ€œ1â€æˆ–â€œä¸€â€
+\renewcommand\chaptername{\CJKthechapter}%%åªæ˜¾ç¤ºæ•°å­—ç« èŠ‚å·ï¼ŒBJTUæ ¼å¼ï¼Œä¸ªäººè®¤ä¸ºæ²¡æœ‰â€œç¬¬ä¸€ç« â€æ ¼å¼æ­£å¼
+\renewcommand\appendixname{é™„å½•}
 \ifthu@bachelor
-  \newcommand{\cabstractname}{ÕªÒª}
+  \newcommand{\cabstractname}{æ‘˜è¦}
   \newcommand{\eabstractname}{ABSTRACT}
 \else
-  %%\newcommand{\cabstractname}{Õª\hspace{1em}Òª}%%Çå»ªÔ­ÓĞ¸ñÊ½
+  %%\newcommand{\cabstractname}{æ‘˜\hspace{1em}è¦}%%æ¸…ååŸæœ‰æ ¼å¼
 %%  \newcommand{\eabstractname}{Abstract}
 
-  \newcommand{\cabstractname}{ÕªÒª}%%%½»´óµÄ¸ñÊ½
-  \newcommand{\mcabstractname}{ÕªÒª:}%%%½»´óµÄ¸ñÊ½,ÓÃÔÚÕªÒªµÄÕıÎÄÖĞ
+  \newcommand{\cabstractname}{æ‘˜è¦}%%%äº¤å¤§çš„æ ¼å¼
+  \newcommand{\mcabstractname}{æ‘˜è¦:}%%%äº¤å¤§çš„æ ¼å¼,ç”¨åœ¨æ‘˜è¦çš„æ­£æ–‡ä¸­
   \newcommand{\eabstractname}{ABSTRACT}
-  \newcommand{\cxuname}{Ğò}
+  \newcommand{\cxuname}{åº}
 \fi
 \let\CJK@todaysave=\today
-\def\CJK@todaysmall@short{\the\year Äê \the\month ÔÂ}
-\def\CJK@todaysmall{\CJK@todaysmall \the\day ÈÕ}
-\def\CJK@todaybig@short{\CJKdigits{\the\year} Äê \CJKnumber{\the\month} ÔÂ}
-\def\CJK@todaybig{\CJK@todaybig@short \CJKnumber{\the\day} ÈÕ}
+\def\CJK@todaysmall@short{\the\year å¹´ \the\month æœˆ}
+\def\CJK@todaysmall{\CJK@todaysmall \the\day æ—¥}
+\def\CJK@todaybig@short{\CJKdigits{\the\year} å¹´ \CJKnumber{\the\month} æœˆ}
+\def\CJK@todaybig{\CJK@todaybig@short \CJKnumber{\the\day} æ—¥}
 \def\CJK@today{\CJK@todaysmall}
 \renewcommand\today{\CJK@today}
 \newcommand\CJKtoday[1][1]{%
@@ -100,88 +100,88 @@
 \def\thu@ckeywords@separator{
   \ifthu@bachelor\hspace{1em}
   \else
-    \ifthu@master\hspace{2em}\else£»\fi
+    \ifthu@master\hspace{2em}\elseï¼›\fi
   \fi}
 \def\thu@ekeywords@separator{
   \ifthu@bachelor\hspace{1em}
   \else
     \ifthu@master\hspace{2em}\else;\fi
   \fi}
-\def\thu@title@sep{£º}
-\def\thu@secretlevel{ÃØÃÜ}
+\def\thu@title@sep{ï¼š}
+\def\thu@secretlevel{ç§˜å¯†}
 \def\thu@secretyear{\the\year}
-%%\def\thu@schoolename{Çå»ª´óÑ§}
-\def\thu@schoolename{±±¾©½»Í¨´óÑ§}
-\def\thu@doctor{²©Ê¿Ñ§Î»ÂÛÎÄ}
-\def\thu@bachelor@subtitle{×ÛºÏÂÛÎÄÑµÁ·}
-\def\thu@bachelor@title@pre{ÌâÄ¿}
-\def\thu@bachelor@departmenttitle{Ïµ±ğ}
-\def\thu@bachelor@majortitle{×¨Òµ}
-\def\thu@bachelor@authortitle{ĞÕÃû}
-\def\thu@secretlevel@inner{ÄÚ²¿}
+%%\def\thu@schoolename{æ¸…åå¤§å­¦}
+\def\thu@schoolename{åŒ—äº¬äº¤é€šå¤§å­¦}
+\def\thu@doctor{åšå£«å­¦ä½è®ºæ–‡}
+\def\thu@bachelor@subtitle{ç»¼åˆè®ºæ–‡è®­ç»ƒ}
+\def\thu@bachelor@title@pre{é¢˜ç›®}
+\def\thu@bachelor@departmenttitle{ç³»åˆ«}
+\def\thu@bachelor@majortitle{ä¸“ä¸š}
+\def\thu@bachelor@authortitle{å§“å}
+\def\thu@secretlevel@inner{å†…éƒ¨}
 \def\thu@secret@title{%
-  \thu@secretlevel\ifx\thu@secretlevel\thu@secretlevel@inner\else ¡ï\fi%
-  \hspace{2em}\thu@secretyear\hspace{1em}Äê}
-\def\thu@apply{£¨ÉêÇëÇå»ª´óÑ§\thu@cdegree Ñ§Î»ÂÛÎÄ£©}
-\def\thu@cdepartmenttitle{ÅàÑøµ¥Î»}
-\def\thu@cmajortitle{Ñ§¿Æ}
-\def\thu@cauthortitle{ÑĞ¾¿Éú}
-\def\thu@csupervisortitle{Ö¸µ¼½ÌÊ¦}
+  \thu@secretlevel\ifx\thu@secretlevel\thu@secretlevel@inner\else â˜…\fi%
+  \hspace{2em}\thu@secretyear\hspace{1em}å¹´}
+\def\thu@apply{ï¼ˆç”³è¯·æ¸…åå¤§å­¦\thu@cdegree å­¦ä½è®ºæ–‡ï¼‰}
+\def\thu@cdepartmenttitle{åŸ¹å…»å•ä½}
+\def\thu@cmajortitle{å­¦ç§‘}
+\def\thu@cauthortitle{ç ”ç©¶ç”Ÿ}
+\def\thu@csupervisortitle{æŒ‡å¯¼æ•™å¸ˆ}
 \ifthu@bachelor
-  \def\thu@cassosupertitle{¸¨µ¼½ÌÊ¦}
+  \def\thu@cassosupertitle{è¾…å¯¼æ•™å¸ˆ}
 \else
-  \def\thu@cassosupertitle{¸±Ö¸µ¼½ÌÊ¦}
+  \def\thu@cassosupertitle{å‰¯æŒ‡å¯¼æ•™å¸ˆ}
 \fi
 \def\thu@ccosupertitle{%
-  \ifthu@doctor ÁªºÏµ¼Ê¦\else \ifthu@master ÁªºÏÖ¸µ¼½ÌÊ¦\fi\fi}
+  \ifthu@doctor è”åˆå¯¼å¸ˆ\else \ifthu@master è”åˆæŒ‡å¯¼æ•™å¸ˆ\fi\fi}
 \cdate{\ifthu@bachelor\CJK@todaysmall@short\else\CJK@todaybig@short\fi}
 \edate{\ifcase \month \or January\or February\or March\or April\or May%
        \or June\or July \or August\or September\or October\or November
        \or December\fi\unskip,\ \ \the\year}
-\newcommand{\thu@authtitle}{¹ØÓÚÑ§Î»ÂÛÎÄÊ¹ÓÃÊÚÈ¨µÄËµÃ÷}
+\newcommand{\thu@authtitle}{å…³äºå­¦ä½è®ºæ–‡ä½¿ç”¨æˆæƒçš„è¯´æ˜}
 \newcommand{\thu@authorization}{%
 \ifthu@bachelor
-±¾ÈËÍêÈ«ÁË½âÇå»ª´óÑ§ÓĞ¹Ø±£Áô¡¢Ê¹ÓÃÑ§Î»ÂÛÎÄµÄ¹æ¶¨£¬¼´£ºÑ§Ğ£ÓĞÈ¨±£ÁôÑ§Î»
-ÂÛÎÄµÄ¸´Ó¡¼ş£¬ÔÊĞí¸ÃÂÛÎÄ±»²éÔÄºÍ½èÔÄ£»Ñ§Ğ£¿ÉÒÔ¹«²¼¸ÃÂÛÎÄµÄÈ«²¿»ò²¿·ÖÄÚ
-Èİ£¬¿ÉÒÔ²ÉÓÃÓ°Ó¡¡¢ËõÓ¡»òÆäËû¸´ÖÆÊÖ¶Î±£´æ¸ÃÂÛÎÄ¡£
+æœ¬äººå®Œå…¨äº†è§£æ¸…åå¤§å­¦æœ‰å…³ä¿ç•™ã€ä½¿ç”¨å­¦ä½è®ºæ–‡çš„è§„å®šï¼Œå³ï¼šå­¦æ ¡æœ‰æƒä¿ç•™å­¦ä½
+è®ºæ–‡çš„å¤å°ä»¶ï¼Œå…è®¸è¯¥è®ºæ–‡è¢«æŸ¥é˜…å’Œå€Ÿé˜…ï¼›å­¦æ ¡å¯ä»¥å…¬å¸ƒè¯¥è®ºæ–‡çš„å…¨éƒ¨æˆ–éƒ¨åˆ†å†…
+å®¹ï¼Œå¯ä»¥é‡‡ç”¨å½±å°ã€ç¼©å°æˆ–å…¶ä»–å¤åˆ¶æ‰‹æ®µä¿å­˜è¯¥è®ºæ–‡ã€‚
 \else
-±¾ÈËÍêÈ«ÁË½âÇå»ª´óÑ§ÓĞ¹Ø±£Áô¡¢Ê¹ÓÃÑ§Î»ÂÛÎÄµÄ¹æ¶¨£¬¼´£º
+æœ¬äººå®Œå…¨äº†è§£æ¸…åå¤§å­¦æœ‰å…³ä¿ç•™ã€ä½¿ç”¨å­¦ä½è®ºæ–‡çš„è§„å®šï¼Œå³ï¼š
 
-Çå»ª´óÑ§ÓµÓĞÔÚÖø×÷È¨·¨¹æ¶¨·¶Î§ÄÚÑ§Î»ÂÛÎÄµÄÊ¹ÓÃÈ¨£¬ÆäÖĞ°üÀ¨£º£¨1£©ÒÑ»ñÑ§Î»µÄÑĞ¾¿Éú
-±ØĞë°´Ñ§Ğ£¹æ¶¨Ìá½»Ñ§Î»ÂÛÎÄ£¬Ñ§Ğ£¿ÉÒÔ²ÉÓÃÓ°Ó¡¡¢ËõÓ¡»òÆäËû¸´ÖÆÊÖ¶Î±£´æÑĞ¾¿ÉúÉÏ½»µÄ
-Ñ§Î»ÂÛÎÄ£»£¨2£©Îª½ÌÑ§ºÍ¿ÆÑĞÄ¿µÄ£¬Ñ§Ğ£¿ÉÒÔ½«¹«¿ªµÄÑ§Î»ÂÛÎÄ×÷Îª×ÊÁÏÔÚÍ¼Êé¹İ¡¢×ÊÁÏ
-ÊÒµÈ³¡Ëù¹©Ğ£ÄÚÊ¦ÉúÔÄ¶Á£¬»òÔÚĞ£Ô°ÍøÉÏ¹©Ğ£ÄÚÊ¦Éúä¯ÀÀ²¿·ÖÄÚÈİ\ifthu@master ¡£\else £»
-£¨3£©¸ù¾İ¡¶ÖĞ»ªÈËÃñ¹²ºÍ¹úÑ§Î»ÌõÀıÔİĞĞÊµÊ©°ì·¨¡·£¬Ïò¹ú¼ÒÍ¼Êé¹İ±¨ËÍ¿ÉÒÔ¹«¿ªµÄÑ§Î»
-ÂÛÎÄ¡£\fi
+æ¸…åå¤§å­¦æ‹¥æœ‰åœ¨è‘—ä½œæƒæ³•è§„å®šèŒƒå›´å†…å­¦ä½è®ºæ–‡çš„ä½¿ç”¨æƒï¼Œå…¶ä¸­åŒ…æ‹¬ï¼šï¼ˆ1ï¼‰å·²è·å­¦ä½çš„ç ”ç©¶ç”Ÿ
+å¿…é¡»æŒ‰å­¦æ ¡è§„å®šæäº¤å­¦ä½è®ºæ–‡ï¼Œå­¦æ ¡å¯ä»¥é‡‡ç”¨å½±å°ã€ç¼©å°æˆ–å…¶ä»–å¤åˆ¶æ‰‹æ®µä¿å­˜ç ”ç©¶ç”Ÿä¸Šäº¤çš„
+å­¦ä½è®ºæ–‡ï¼›ï¼ˆ2ï¼‰ä¸ºæ•™å­¦å’Œç§‘ç ”ç›®çš„ï¼Œå­¦æ ¡å¯ä»¥å°†å…¬å¼€çš„å­¦ä½è®ºæ–‡ä½œä¸ºèµ„æ–™åœ¨å›¾ä¹¦é¦†ã€èµ„æ–™
+å®¤ç­‰åœºæ‰€ä¾›æ ¡å†…å¸ˆç”Ÿé˜…è¯»ï¼Œæˆ–åœ¨æ ¡å›­ç½‘ä¸Šä¾›æ ¡å†…å¸ˆç”Ÿæµè§ˆéƒ¨åˆ†å†…å®¹\ifthu@master ã€‚\else ï¼›
+ï¼ˆ3ï¼‰æ ¹æ®ã€Šä¸­åäººæ°‘å…±å’Œå›½å­¦ä½æ¡ä¾‹æš‚è¡Œå®æ–½åŠæ³•ã€‹ï¼Œå‘å›½å®¶å›¾ä¹¦é¦†æŠ¥é€å¯ä»¥å…¬å¼€çš„å­¦ä½
+è®ºæ–‡ã€‚\fi
 
-±¾ÈË±£Ö¤×ñÊØÉÏÊö¹æ¶¨¡£
+æœ¬äººä¿è¯éµå®ˆä¸Šè¿°è§„å®šã€‚
 \fi}
 \newcommand{\thu@authorizationaddon}{%
-  \ifthu@bachelor(ÉæÃÜµÄÑ§Î»ÂÛÎÄÔÚ½âÃÜºóÓ¦×ñÊØ´Ë¹æ¶¨)\else £¨±£ÃÜµÄÂÛÎÄÔÚ½âÃÜºóÓ¦×ñÊØ´Ë¹æ¶¨£©\fi}
-\newcommand{\thu@authorsig}{\ifthu@bachelor Ç©\hskip1emÃû£º\else ×÷ÕßÇ©Ãû£º\fi}
-\newcommand{\thu@teachersig}{µ¼Ê¦Ç©Ãû£º}
-\newcommand{\thu@frontdate}{ÈÕ\hspace{2em}ÆÚ£º}
-\newcommand{\thu@ckeywords@title}{¹Ø¼ü´Ê£º}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%½»´óÂÛÎÄÕªÒª¹Ø¼ü´ÊÏÂ±ßÒªÇóÓĞ·ÖÀàºÅ
-\newcommand{\thu@cclassno@title}{·ÖÀàºÅ£º}
-\newcommand{\thu@eclassno@title}{CLASSNO£º}
+  \ifthu@bachelor(æ¶‰å¯†çš„å­¦ä½è®ºæ–‡åœ¨è§£å¯†ååº”éµå®ˆæ­¤è§„å®š)\else ï¼ˆä¿å¯†çš„è®ºæ–‡åœ¨è§£å¯†ååº”éµå®ˆæ­¤è§„å®šï¼‰\fi}
+\newcommand{\thu@authorsig}{\ifthu@bachelor ç­¾\hskip1emåï¼š\else ä½œè€…ç­¾åï¼š\fi}
+\newcommand{\thu@teachersig}{å¯¼å¸ˆç­¾åï¼š}
+\newcommand{\thu@frontdate}{æ—¥\hspace{2em}æœŸï¼š}
+\newcommand{\thu@ckeywords@title}{å…³é”®è¯ï¼š}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%äº¤å¤§è®ºæ–‡æ‘˜è¦å…³é”®è¯ä¸‹è¾¹è¦æ±‚æœ‰åˆ†ç±»å·
+\newcommand{\thu@cclassno@title}{åˆ†ç±»å·ï¼š}
+\newcommand{\thu@eclassno@title}{CLASSNOï¼š}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\newcommand{\thu@denotation@name}{Ö÷Òª·ûºÅ¶ÔÕÕ±í}
-\newcommand{\thu@ackshortname}{ÖÂĞ»}
-\newcommand{\thu@ackname}{ÖÂ\hspace{1em}Ğ»}
-\newcommand{\thu@acklongname}{ÖÂĞ»ÓëÉùÃ÷}
-\newcommand{\thu@declareshortname}{ÉùÃ÷}
-\newcommand{\thu@declarename}{Éù\hspace{1em}Ã÷}
-\newcommand{\thu@declaretext}{±¾ÈËÖ£ÖØÉùÃ÷£ºËù³Ê½»µÄÑ§Î»ÂÛÎÄ£¬ÊÇ±¾ÈËÔÚµ¼Ê¦Ö¸µ¼ÏÂ
-  £¬¶ÀÁ¢½øĞĞÑĞ¾¿¹¤×÷ËùÈ¡µÃµÄ³É¹û¡£¾¡ÎÒËùÖª£¬³ıÎÄÖĞÒÑ¾­×¢Ã÷ÒıÓÃµÄÄÚÈİÍâ£¬±¾Ñ§Î»ÂÛ
-  ÎÄµÄÑĞ¾¿³É¹û²»°üº¬ÈÎºÎËûÈËÏíÓĞÖø×÷È¨µÄÄÚÈİ¡£¶Ô±¾ÂÛÎÄËùÉæ¼°µÄÑĞ¾¿¹¤×÷×ö³ö¹±Ï×µÄ
-  ÆäËû¸öÈËºÍ¼¯Ìå£¬¾ùÒÑÔÚÎÄÖĞÒÔÃ÷È··½Ê½±êÃ÷¡£}
-\newcommand{\thu@signature}{Ç©\hspace{1em}Ãû£º}
-\newcommand{\thu@backdate}{ÈÕ\hspace{1em}ÆÚ£º}
+\newcommand{\thu@denotation@name}{ä¸»è¦ç¬¦å·å¯¹ç…§è¡¨}
+\newcommand{\thu@ackshortname}{è‡´è°¢}
+\newcommand{\thu@ackname}{è‡´\hspace{1em}è°¢}
+\newcommand{\thu@acklongname}{è‡´è°¢ä¸å£°æ˜}
+\newcommand{\thu@declareshortname}{å£°æ˜}
+\newcommand{\thu@declarename}{å£°\hspace{1em}æ˜}
+\newcommand{\thu@declaretext}{æœ¬äººéƒ‘é‡å£°æ˜ï¼šæ‰€å‘ˆäº¤çš„å­¦ä½è®ºæ–‡ï¼Œæ˜¯æœ¬äººåœ¨å¯¼å¸ˆæŒ‡å¯¼ä¸‹
+  ï¼Œç‹¬ç«‹è¿›è¡Œç ”ç©¶å·¥ä½œæ‰€å–å¾—çš„æˆæœã€‚å°½æˆ‘æ‰€çŸ¥ï¼Œé™¤æ–‡ä¸­å·²ç»æ³¨æ˜å¼•ç”¨çš„å†…å®¹å¤–ï¼Œæœ¬å­¦ä½è®º
+  æ–‡çš„ç ”ç©¶æˆæœä¸åŒ…å«ä»»ä½•ä»–äººäº«æœ‰è‘—ä½œæƒçš„å†…å®¹ã€‚å¯¹æœ¬è®ºæ–‡æ‰€æ¶‰åŠçš„ç ”ç©¶å·¥ä½œåšå‡ºè´¡çŒ®çš„
+  å…¶ä»–ä¸ªäººå’Œé›†ä½“ï¼Œå‡å·²åœ¨æ–‡ä¸­ä»¥æ˜ç¡®æ–¹å¼æ ‡æ˜ã€‚}
+\newcommand{\thu@signature}{ç­¾\hspace{1em}åï¼š}
+\newcommand{\thu@backdate}{æ—¥\hspace{1em}æœŸï¼š}
 \ifthu@bachelor
-  \newcommand{\thu@resume@title}{ÔÚÑ§ÆÚ¼ä²Î¼Ó¿ÎÌâµÄÑĞ¾¿³É¹û}
+  \newcommand{\thu@resume@title}{åœ¨å­¦æœŸé—´å‚åŠ è¯¾é¢˜çš„ç ”ç©¶æˆæœ}
 \else
-  \newcommand{\thu@resume@title}{¸öÈË¼òÀú¡¢ÔÚÑ§ÆÚ¼ä·¢±íµÄÑ§ÊõÂÛÎÄÓëÑĞ¾¿³É¹û}
+  \newcommand{\thu@resume@title}{ä¸ªäººç®€å†ã€åœ¨å­¦æœŸé—´å‘è¡¨çš„å­¦æœ¯è®ºæ–‡ä¸ç ”ç©¶æˆæœ}
 \fi
 \endinput
 %%

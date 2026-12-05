@@ -3,17 +3,16 @@ entering extended mode
 **E:/交大云盘/交大工作/2019年/教改项目/03_北京交通大学硕士
 中期检查模板20191202/data/mresume.tex
 
-(E:/交大云盘/交大工作/2019年/教改项目/03_北京交通大学硕士�
-��期检查模板20191202/data/mresume.tex
+(E:/交大云盘/交大工作/2019年/教改项目/03_北京交通大学硕士中期检查模板20191202/data/mresume.tex
 LaTeX2e <2011/06/27>
 Babel <v3.8m> and hyphenation patterns for loaded.
 ! Undefined control sequence.
 l.1 \mmchapter
-              {����}\songti\wuhao\baselinestretch{16pt}
+              {索引}\songti\wuhao\baselinestretch{16pt}
 ? 
 ! Emergency stop.
 l.1 \mmchapter
-              {����}\songti\wuhao\baselinestretch{16pt}
+              {索引}\songti\wuhao\baselinestretch{16pt}
 End of file on the terminal!
 
  
