@@ -3,7 +3,7 @@
 
 在软件测试管理系统的测试设计环节，接口测试用例既要验证单个接口的参数约束和业务规则，也要覆盖由多个接口共同完成的业务操作。部分业务分支只有在资源已创建、调用者具有相应权限或对象处于特定状态时才会触发。例如，验证已支付订单是否会拒绝取消，需要先通过前序操作建立订单的已支付状态，并在后续调用中传递同一订单的标识。仅对目标接口生成不同的输入参数，往往难以覆盖这类依赖前置状态的业务分支。
 
-为此，本章研究一种结合源码静态分析与大语言模型的接口测试用例生成方法。在 SAINT 的操作依赖图基础上，该方法显式描述操作的前置条件、状态变化以及跨接口的参数绑定关系。执行初始测试后，依据覆盖反馈识别未覆盖目标，并从目标所需状态出发，复用已有可执行的操作前缀，在给定搜索预算内补全缺失的前置操作，生成并执行相应的接口测试用例。本章拟在相同请求预算下开展对照实验和消融实验，以状态相关目标命中率、代码覆盖率及执行成本为主要指标，评估显式状态建模与操作序列补全的作用。
+为此，本章研究一种结合源码静态分析与大语言模型的接口测试用例生成方法。该方法在操作依赖图中显式描述操作的前置条件、状态变化以及跨接口的参数绑定关系。执行初始测试后，依据覆盖反馈识别未覆盖目标，并从目标所需状态出发，复用已有可执行的操作前缀，在给定搜索预算内补全缺失的前置操作，生成并执行相应的接口测试用例。本章拟在相同请求预算下开展对照实验和消融实验，以状态相关目标命中率、代码覆盖率及执行成本为主要指标，评估显式状态建模与操作序列补全的作用。
 
 \section{问题定义}
 \label{sec:test-generation-problem}
@@ -40,6 +40,76 @@
 因此，给定源码、初始状态、覆盖反馈和请求预算，接口测试用例生成的目标是为待测端点生成能够从等价初始状态重放的测试用例及相应的 Java JUnit 测试，并在预算内尽可能多地命中未覆盖目标。请求预算按实际发出的 HTTP 请求计数，包括前置请求、目标请求和验证查询。
 
 \section{数据采集与预处理}
+\label{sec:test-generation-data}
+
+本文从被测项目的源码、接口规范和运行配置中收集测试所需信息。端点建模参考 \href{https://doi.org/10.1145/3744916.3773185}{SAINT}，将控制器映射、请求参数、响应结构及可达数据库操作整理为统一的端点记录，供后续构建操作依赖图和生成测试用例使用。
+
+（1）数据采集
+
+本文拟选取六个采用 Spring Boot 的开源 Java 项目，涵盖页面与表单处理、注释查询、文章发布与收藏、预约管理、打印请求和任务调度。各项目的接口规范来源有所不同。Spring PetClinic 通过 MVC 控制器处理页面请求和表单提交，Genome Nexus 使用 Swagger 2.0 描述注释查询接口，RealWorld Spring Boot 采用外部维护的官方接口规范。Reservations API、ProxyPrint 和 Quartz Manager 收录于 \href{https://github.com/WebFuzzing/Dataset}{WebFuzzing Dataset}。各项目固定版本源码的规模统计见表~\ref{tab:test-generation-projects}。
+
+\begin{center}
+\begin{minipage}{\linewidth}
+  \centering
+  \captionsetup{type=table}
+  \caption{被测项目基本信息}
+  \label{tab:test-generation-projects}
+  \caption*{Table~\thetable\quad Characteristics of the Projects under Test}
+  \small
+  \begin{tabular}{@{}llclrrr@{}}
+    \toprule
+    项目 & 框架 & Java & 接口规范 & NCLOC & 类数 & 端点数 \\
+    \midrule
+    Spring PetClinic     & Spring Boot & 17 & 无              & 932      & 22  & 17 \\
+    Genome Nexus         & Spring Boot & 8  & Swagger 2.0     & 16\,504  & 296 & 48 \\
+    RealWorld Spring Boot & Spring Boot & 11 & 外部 OpenAPI    & 3\,391   & 79 & 19 \\
+    Reservations API     & Spring Boot & 11 & springdoc 生成  & 846      & 24 & 7 \\
+    ProxyPrint           & Spring Boot & 8  & Swagger 2.0     & 5\,468   & 56 & 68 \\
+    Quartz Manager       & Spring Boot & 21 & springdoc 生成  & 3\,277   & 88 & 32 \\
+    \bottomrule
+  \end{tabular}
+\end{minipage}
+\end{center}
+
+统计范围限定为版本库中各纳入模块的 \texttt{src/main/java} 目录下的 Java 文件。Genome Nexus 统计模型、组件、持久化、服务和 Web 五个模块，Quartz Manager 统计可独立运行的示例应用及其 API、安全、UI 和公共模块，其余项目统计根模块。本文使用 Tree-sitter 解析 Java 源码，先移除注释，再逐文件累计非空行，得到非注释代码行数（NCLOC）。同时含有代码和注释的行计为一行。六个项目的 NCLOC 均用 cloc 2.06 复核。类数按语法树中的具名类声明累加，包含具名嵌套类，接口、枚举、记录类、注解类型及匿名类另行区分。端点数按下文的路由归一化规则计算。Java 版本和接口规范类型依据项目构建配置与文档确定，其中 ProxyPrint 采用 Java 8 运行环境，Maven 编译目标为 Java 7。
+
+（2）数据预处理
+
+项目之间的路由声明、参数绑定方式及接口规范来源存在差异。本文以源码中的控制器映射为依据识别端点，有接口规范时结合规范核对路由和字段信息。具体处理过程如下。
+
+1）端点识别与路由归一化
+
+首先扫描源码中显式声明的 Spring 请求映射注解，将类级路径前缀与方法级路径合并。对声明了多个路径或 HTTP 方法的映射逐项展开，按 HTTP 方法与路径模板组成的二元组去重，形成式~\eqref{eq:test-generation-endpoints} 中的端点集合 $V$。表中的端点数为去重后的二元组数量。未限定 HTTP 方法的映射按一个 \texttt{ANY} 端点计入，Genome Nexus 和 ProxyPrint 各有一项。每条记录保留对应的控制器类、方法签名及源码位置。对于外部接口规范中的路径，结合项目的服务基地址进行核对。例如，RealWorld Spring Boot 的 19 个端点均可在官方规范中找到对应操作，测试请求的基地址取决于该 Spring 实现的部署配置。
+
+2）端点信息提取
+
+使用 CodeLLM DevKit（CLDK）获取符号表和调用图，从端点方法出发，沿调用链定位参数校验、数据库访问与响应构造代码。根据方法签名和绑定注解记录参数名称、类型及输入位置，再利用大语言模型从相关源码片段中提取取值约束、参数间依赖和响应字段，并核对对应的参数、字段及源码位置。记录可达数据库操作的位置，供后续定位覆盖目标。表~\ref{tab:test-generation-endpoint-example} 以 RealWorld Spring Boot 的文章收藏接口为例，展示预处理后的部分字段。
+
+\begin{center}
+\begin{minipage}{\linewidth}
+  \centering
+  \captionsetup{type=table}
+  \caption{预处理后的端点记录示例}
+  \label{tab:test-generation-endpoint-example}
+  \caption*{Table~\thetable\quad Example of a Preprocessed Endpoint Record}
+  \small
+  \begin{tabular}{@{}lp{0.70\textwidth}@{}}
+    \toprule
+    字段 & 内容 \\
+    \midrule
+    HTTP 方法与路径 & \texttt{POST /articles/\{slug\}/favorite} \\
+    控制器方法 & \texttt{ArticleFavoriteApi.favoriteArticle} \\
+    路径参数 & \texttt{slug}，字符串，用于定位文章 \\
+    数据库操作 & 按 \texttt{slug} 查询文章，保存当前用户的收藏记录 \\
+    成功响应 & HTTP 200，响应体包含 \texttt{article} 对象 \\
+    \bottomrule
+  \end{tabular}
+\end{minipage}
+\end{center}
+
+3）测试环境初始化
+
+根据各项目的构建与运行配置，准备相应的 JDK、数据库、初始数据和测试认证配置。以 RealWorld Spring Boot 为例，重放用例前恢复 SQLite 数据库的初始状态，执行需要登录的请求时使用当次登录响应返回的令牌。对 Spring PetClinic，保留项目启动时加载的 H2 初始数据，并按控制器的绑定方式组织表单请求。测试环境需支持在重放前恢复至第~\ref{sec:test-generation-problem} 节定义的等价初始状态 $s_0$，并将请求执行的覆盖信息关联到相同版本的应用源码。表~\ref{tab:test-generation-projects} 中的端点数用于描述项目规模，实际参与测试的端点及其覆盖情况在运行实验时记录。
 
 \section{算法设计}
 
