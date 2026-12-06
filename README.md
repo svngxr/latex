@@ -5,7 +5,8 @@
 ```sh
 mkdir -p build/data
 xelatex -halt-on-error -file-line-error -output-directory=build main_r1.tex &&
-xelatex -halt-on-error -file-line-error -output-directory=build main_r1.tex
+xelatex -halt-on-error -file-line-error -output-directory=build main_r1.tex &&
+xdg-open build/main_r1.pdf
 ```
 
 第二次编译用于更新目录和交叉引用。
